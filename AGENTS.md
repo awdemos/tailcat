@@ -76,3 +76,7 @@ go vet ./...
 - Requires a reachable DERP relay (default public relays or bring your own).
 - No routing/DNS changes; it is userspace only.
 - WebAssembly build has no direct P2P path until WebRTC support lands.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
